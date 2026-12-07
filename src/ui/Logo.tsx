@@ -13,7 +13,7 @@ export function Wordmark() {
   return (
     <span className="wordmark">
       <LogoMark />
-      <span>{tr('Church Slide')}</span>
+      <span>{tr('Restaura Slides')}</span>
     </span>
   );
 }

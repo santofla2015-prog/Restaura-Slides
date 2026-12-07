@@ -45,10 +45,10 @@ export function SupportCard({ onDismiss }: { onDismiss?: () => void }) {
       <PixQr />
       <div className="support-body">
         <h3 id="support-title">
-          <LuHeart aria-hidden />{' '}{tr('Gostou? Ajude a manter o Church Slide gratuito')}
+          <LuHeart aria-hidden />{' '}{tr('Gostou? Ajude a manter o Restaura Slides gratuito')}
         </h3>
         <p>
-          {tr('É opcional: seus vídeos já estão prontos. O Church Slide é feito por um voluntário e qualquer valor ajuda a continuar melhorando. Aponte a câmera do app do banco para o QR Code ou copie o código Pix.')}
+          {tr('É opcional: seus vídeos já estão prontos. O Restaura Slides é feito por um voluntário e qualquer valor ajuda a continuar melhorando. Aponte a câmera do app do banco para o QR Code ou copie o código Pix.')}
         </p>
         <p className="support-to">{tr('Pix para')}{' '}{PIX_NAME}</p>
         <div className="support-actions">

@@ -1,4 +1,4 @@
-/* Church Slide — service worker (offline-first).
+/* Restaura Slides — service worker (offline-first).
  * Gerado por scripts/build.mjs, que preenche a versão e a lista de pré-cache abaixo.
  *
  * Estratégia:

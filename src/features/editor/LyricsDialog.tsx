@@ -15,7 +15,7 @@ const MODES: SplitMode[] = ['stanza', 'pairs', 'line', 'manual'];
 /** Colar/editar a letra completa e escolher como ela vira trechos. */
 export function LyricsDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   return (
-    <Modal open={open} onClose={onClose} title={tr('Letra completa')} description={tr('Cole ou digite a letra inteira. O Church Slide divide em trechos para o telão e reconhece marcadores como [Refrão] ou [Verso 1].')} width={900}>
+    <Modal open={open} onClose={onClose} title={tr('Letra completa')} description={tr('Cole ou digite a letra inteira. O Restaura Slides divide em trechos para o telão e reconhece marcadores como [Refrão] ou [Verso 1].')} width={900}>
       {open && <LyricsForm onClose={onClose} />}
     </Modal>
   );

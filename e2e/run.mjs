@@ -69,7 +69,7 @@ const op = await ctx.newPage();
 watch(op, 'operador');
 let projectId = '';
 
-console.log('\nChurch Slide · e2e\n');
+console.log('\nRestaura Slides · e2e\n');
 
 await step('biblioteca abre vazia e sem erros', async () => {
   await op.goto(BASE);
@@ -1668,11 +1668,11 @@ await step('primeiro acesso: boas-vindas pede idioma e tema (prévias), o site i
   await pg.goto(BASE);
   const dlg = pg.locator('dialog.wl[open]');
   await dlg.waitFor();
-  await dlg.getByRole('heading', { name: 'Bem-vindo ao Church Slide' }).waitFor(); // navegador em pt-BR: abre em português
+  await dlg.getByRole('heading', { name: 'Bem-vindo ao Restaura Slides' }).waitFor(); // navegador em pt-BR: abre em português
   assert((await dlg.locator('.wl-theme .wl-prev').count()) === 2, 'duas prévias visuais de tema');
   // a escolha do idioma troca o texto da própria tela na hora
   await dlg.getByRole('radio', { name: /English/ }).click();
-  await dlg.getByRole('heading', { name: 'Welcome to Church Slide' }).waitFor();
+  await dlg.getByRole('heading', { name: 'Welcome to Restaura Slides' }).waitFor();
   // tema: clicar na prévia aplica na hora
   await dlg.getByRole('radio', { name: /Dark/ }).click();
   assert((await pg.evaluate(() => document.documentElement.dataset.theme)) === 'dark', 'a prévia escura aplica o tema');

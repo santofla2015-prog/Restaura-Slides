@@ -103,7 +103,7 @@ export async function buildBackup(onProgress?: (f: number) => void): Promise<{ b
 
 /**
  * Leitor de ZIP mínimo: lê o diretório central e devolve cada arquivo como Blob (sem carregar tudo na memória).
- * Aceita "store" (o que o Church Slide grava) e "deflate" (se a pessoa recompactou o arquivo).
+ * Aceita "store" (o que o Restaura Slides grava) e "deflate" (se a pessoa recompactou o arquivo).
  */
 export async function readZip(zip: Blob): Promise<Map<string, () => Promise<Blob>>> {
   const tailSize = Math.min(zip.size, 66_000);
@@ -115,7 +115,7 @@ export async function readZip(zip: Blob): Promise<Map<string, () => Promise<Blob
       break;
     }
   }
-  if (eocd < 0) throw new Error(tr('Este arquivo não é um backup do Church Slide.'));
+  if (eocd < 0) throw new Error(tr('Este arquivo não é um backup do Restaura Slides.'));
   const count = tail.getUint16(eocd + 10, true);
   const cdSize = tail.getUint32(eocd + 12, true);
   const cdOffset = tail.getUint32(eocd + 16, true);
@@ -141,7 +141,7 @@ export async function readZip(zip: Blob): Promise<Map<string, () => Promise<Blob
       if (method === 8 && typeof DecompressionStream !== 'undefined') {
         return new Response(raw.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();
       }
-      throw new Error(tr('Este arquivo não é um backup do Church Slide.'));
+      throw new Error(tr('Este arquivo não é um backup do Restaura Slides.'));
     });
   }
   return out;
@@ -160,15 +160,15 @@ export interface RestoreResult {
 export async function restoreBackup(file: Blob, onProgress?: (f: number) => void): Promise<RestoreResult> {
   const zip = await readZip(file);
   const getManifest = zip.get(MANIFEST);
-  if (!getManifest) throw new Error(tr('Este arquivo não é um backup do Church Slide.'));
+  if (!getManifest) throw new Error(tr('Este arquivo não é um backup do Restaura Slides.'));
   let m: Manifest;
   try {
     m = JSON.parse(await (await getManifest()).text());
   } catch {
-    throw new Error(tr('Este arquivo não é um backup do Church Slide.'));
+    throw new Error(tr('Este arquivo não é um backup do Restaura Slides.'));
   }
-  if (m?.format !== BACKUP_FORMAT) throw new Error(tr('Este arquivo não é um backup do Church Slide.'));
-  if (typeof m.version === 'number' && m.version > VERSION) throw new Error(tr('Este backup foi feito por uma versão mais nova do Church Slide.'));
+  if (m?.format !== BACKUP_FORMAT) throw new Error(tr('Este arquivo não é um backup do Restaura Slides.'));
+  if (typeof m.version === 'number' && m.version > VERSION) throw new Error(tr('Este backup foi feito por uma versão mais nova do Restaura Slides.'));
 
   const r: RestoreResult = { projectsAdded: 0, projectsUpdated: 0, designsAdded: 0, designsUpdated: 0, media: 0, skipped: 0 };
   const media = Array.isArray(m.media) ? m.media : [];

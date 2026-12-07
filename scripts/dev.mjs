@@ -30,4 +30,4 @@ const ctx = await context({
 });
 await ctx.watch();
 const { hosts, port: p } = await ctx.serve({ servedir: out, port });
-console.log(`\n  Church Slide (dev)  →  http://localhost:${p}/\n  ${hosts.join(', ')}\n`);
+console.log(`\n  Restaura Slides (dev)  →  http://localhost:${p}/\n  ${hosts.join(', ')}\n`);

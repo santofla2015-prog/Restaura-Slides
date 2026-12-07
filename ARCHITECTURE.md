@@ -1,4 +1,4 @@
-# Church Slide — Arquitetura
+# Restaura Slides — Arquitetura
 
 Plataforma *local-first* para criar e projetar letras de louvores com animações, fundos e Motion Blur.
 Roda inteira no navegador: sem servidor, sem conta, sem internet depois da primeira abertura.
@@ -431,7 +431,7 @@ de computador para computador; as embutidas saem iguais em qualquer lugar e func
 **Atualizações:** o service worker busca o `index.html` na rede primeiro (até 4 s) e só usa o guardado sem
 internet, e é registrado com `updateViaCache: 'none'`. Assim uma versão publicada aparece no próximo acesso.
 (Antes o `index.html` vinha sempre do cache: o navegador podia ficar preso numa versão antiga.) Se mesmo assim o
-aplicativo não abrir, o `index.html` mostra "O Church Slide não abriu" com um botão que apaga a cópia guardada
+aplicativo não abrir, o `index.html` mostra "O Restaura Slides não abriu" com um botão que apaga a cópia guardada
 do site e recarrega — os louvores (IndexedDB) não são tocados.
 
 

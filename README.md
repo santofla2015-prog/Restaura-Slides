@@ -1,4 +1,4 @@
-# Church Slide
+# Restaura Slides
 
 Crie letras de louvor animadas para o telão da igreja e baixe **um vídeo por trecho** (animação + letra parada com o fundo em movimento), prontos para usar no Holyrics ou em qualquer programa de projeção.
 

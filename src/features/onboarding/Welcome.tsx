@@ -11,7 +11,7 @@ import { LogoMark } from '../../ui/Logo';
  */
 const COPY: Record<Lang, { hello: string; lead: string; lang: string; look: string; light: string; dark: string; lightHint: string; darkHint: string; go: string; later: string }> = {
   'pt-BR': {
-    hello: 'Bem-vindo ao Church Slide',
+    hello: 'Bem-vindo ao Restaura Slides',
     lead: 'Escolha o idioma e a aparência do site. Dá para mudar os dois depois.',
     lang: 'Idioma',
     look: 'Aparência',
@@ -23,7 +23,7 @@ const COPY: Record<Lang, { hello: string; lead: string; lang: string; look: stri
     later: 'O telão é sempre escuro, nos dois.',
   },
   en: {
-    hello: 'Welcome to Church Slide',
+    hello: 'Welcome to Restaura Slides',
     lead: 'Choose the language and look of the site. You can change both later.',
     lang: 'Language',
     look: 'Appearance',
@@ -35,7 +35,7 @@ const COPY: Record<Lang, { hello: string; lead: string; lang: string; look: stri
     later: 'The projector screen is always dark, in both.',
   },
   es: {
-    hello: 'Bienvenido a Church Slide',
+    hello: 'Bienvenido a Restaura Slides',
     lead: 'Elige el idioma y la apariencia del sitio. Puedes cambiar ambos después.',
     lang: 'Idioma',
     look: 'Apariencia',

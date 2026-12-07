@@ -71,7 +71,7 @@ function ExportLoop({ design }: { design: BackgroundDesign }) {
     <div className="xd">
       {!supported && (
         <p className="xd-warn" role="alert">
-          <LuTriangleAlert aria-hidden />{' '}{tr('Este navegador não consegue gerar vídeo. Abra o Church Slide no Google Chrome ou no Microsoft Edge.')}
+          <LuTriangleAlert aria-hidden />{' '}{tr('Este navegador não consegue gerar vídeo. Abra o Restaura Slides no Google Chrome ou no Microsoft Edge.')}
         </p>
       )}
       <fieldset className="xd-opts" disabled={phase === 'running'}>

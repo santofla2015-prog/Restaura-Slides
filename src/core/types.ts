@@ -1,5 +1,5 @@
 /**
- * Modelo de dados do Church Slide.
+ * Modelo de dados do Restaura Slides.
  * Tudo aqui é serializável em JSON (vai para o IndexedDB). Mídia pesada
  * (imagens, vídeos, fontes) fica em outro store e é referenciada por `mediaId`.
  */

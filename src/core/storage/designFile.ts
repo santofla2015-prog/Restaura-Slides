@@ -42,8 +42,8 @@ export async function importDesignFile(file: File): Promise<BackgroundDesign> {
   } catch {
     throw new Error(tr('O arquivo não é um JSON válido.'));
   }
-  if (parsed?.format !== FORMAT || !parsed.design) throw new Error(tr('Este arquivo não é um fundo do Church Slide.'));
-  if (typeof parsed.version === 'number' && parsed.version > VERSION) throw new Error(tr('Este fundo foi criado por uma versão mais nova do Church Slide.'));
+  if (parsed?.format !== FORMAT || !parsed.design) throw new Error(tr('Este arquivo não é um fundo do Restaura Slides.'));
+  if (typeof parsed.version === 'number' && parsed.version > VERSION) throw new Error(tr('Este fundo foi criado por uma versão mais nova do Restaura Slides.'));
   let json = JSON.stringify(parsed.design);
   for (const [oldId, m] of Object.entries(parsed.media ?? {})) {
     try {
@@ -56,6 +56,6 @@ export async function importDesignFile(file: File): Promise<BackgroundDesign> {
     }
   }
   const design = sanitizeDesign(JSON.parse(json));
-  if (!design) throw new Error(tr('Este arquivo não é um fundo do Church Slide.'));
+  if (!design) throw new Error(tr('Este arquivo não é um fundo do Restaura Slides.'));
   return saveDesign(copyDesign(design));
 }

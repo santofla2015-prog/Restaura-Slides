@@ -46,5 +46,5 @@ export function startPreview(p = port, base = '/') {
 if (import.meta.url === `file://${process.argv[1]}`) {
   const base = process.env.BASE_PATH || '/';
   await startPreview(port, base);
-  console.log(`\n  Church Slide (build)  →  http://localhost:${port}${base}\n`);
+  console.log(`\n  Restaura Slides (build)  →  http://localhost:${port}${base}\n`);
 }
